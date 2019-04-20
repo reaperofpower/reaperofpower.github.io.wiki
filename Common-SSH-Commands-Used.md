@@ -1,0 +1,1 @@
+Screen -S "Name" 'starts a windows to hold active process when ssh closes
